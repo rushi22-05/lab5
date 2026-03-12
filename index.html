@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-white p-5">
+
+    <div class="container border border-secondary p-4 rounded">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1>Animals</h1>
+            <div class="btn-group">
+                <button class="btn btn-secondary btn-sm">Dark</button>
+                <button class="btn btn-light btn-sm">Light</button>
+            </div>
+        </div>
+        <div class="row align-items-center mb-5">
+            <div class="col-md-4">
+    <input type="text" id="animalSearch" class="form-control" placeholder="Search Animals">
+</div>
+<div class="col-md-8">
+                <ul class="nav nav-pills justify-content-end">
+                    <li class="nav-item"><a class="nav-link text-primary" href="#">Adaptations</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Behavior</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="#">Conservation</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="#">Diversity</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card bg-dark border-secondary h-100 p-3">
+                    <img src="penguins.jpg" class="card-img-top rounded-circle img-fluid" alt="Penguins">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-dark border-secondary h-100 p-3">
+                    <img src="puppies.webp" class="card-img-top rounded-circle img-fluid" alt="Puppies">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-dark border-secondary h-100 p-3">
+                    <img src="Cat.jpg" class="card-img-top rounded-circle img-fluid" alt="Cat">
+                </div>
+            </div>
+        </div>
+    </div>
+<script>
+    // Select the root element and both buttons
+    const htmlElement = document.documentElement;
+    const darkBtn = document.querySelector('.btn-secondary');
+    const lightBtn = document.querySelector('.btn-light');
+
+    // Function to set Dark Mode
+    darkBtn.addEventListener('click', () => {
+        htmlElement.setAttribute('data-bs-theme', 'dark');
+        // Adds a dark background to the body for consistency
+        document.body.className = 'bg-dark text-white p-5';
+    });
+
+    // Function to set Light Mode
+    lightBtn.addEventListener('click', () => {
+        htmlElement.setAttribute('data-bs-theme', 'light');
+        // Removes dark background classes for light mode
+        document.body.className = 'bg-light text-dark p-5';
+    });
+</script>
+</body>
+</html>
